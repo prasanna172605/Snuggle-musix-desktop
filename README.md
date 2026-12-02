@@ -20,6 +20,12 @@
 
 **Snuggle Musix Desktop** brings an ad-free YouTube Music experience natively to **Windows**, **macOS**, and **Linux**. Written in Go using `mygo`, it launches quickly, uses minimal memory, and includes desktop-first integrations such as system tray mini-player controls, media keys, synced lyrics, a 10-band equalizer, offline downloads, local MCP AI control, and **Snuggle Connect** for seamless LAN sync with Snuggle Musix on Android.
 
+### Screenshots
+
+| Now Playing & Queue | Full-Screen Album Art | Full-Screen Synced Lyrics |
+| :---: | :---: | :---: |
+| ![Now Playing](./assets/now-playing.jpg) | ![Full-Screen Album Art](./assets/fullscreen-art.jpg) | ![Full-Screen Synced Lyrics](./assets/fullscreen-lyrics.jpg) |
+
 ---
 
 ## Features
