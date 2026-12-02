@@ -1,0 +1,23 @@
+{
+  "name": "Snuggle Musix",
+  "slug": "snuggle-musix",
+  "identifier": "com.abberant.snugglemusix",
+  "version": "1.0.0",
+  "publisher": "Abberant",
+  "copyright": "Copyright © 2026 Abberant (Prasanna)",
+  "license": "GPL-3.0-only",
+  "out": "build",
+  "urlSchemes": ["snugglemusix", "snuggle"],
+  "macos": {
+    "infoPlist": {
+      "CFBundleVersion": "100",
+      "CFBundleShortVersionString": "1.0.0"
+    }
+  },
+  "linux": {
+    "maintainer": "Abberant (Prasanna)",
+    "comment": "Snuggle Musix Desktop — A lightweight native desktop music player for YouTube Music",
+    "depends": ["libayatana-appindicator3-1"],
+    "command": ["snugglemusix"]
+  }
+}
